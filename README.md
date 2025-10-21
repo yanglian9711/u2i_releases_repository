@@ -1,0 +1,2 @@
+# u2i_releases_repository
+u2i_releases_repository，专门放发行版文件
